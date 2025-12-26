@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Главная | Портфолио веб-разработчика Владимира</title>
+    <meta name="description" content="Портфолио веб-разработчика. Современные сайты, HTML, CSS, JS.">
+    <meta name="author" content="Владимир">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/apple.png">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C4D6LFCE9T"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-C4D6LFCE9T');
+    </script>
+</head>
+
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo-link">
+                <img src="img/apple.png" alt="Логотип" width="32" height="32">
+                <span>MyPortfolio</span>
+            </a>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Верстка и разработка современных сайтов</h1>
+                <p>Привет! Меня зовут Владимир. Я создаю быстрые, адаптивные и удобные веб-интерфейсы. Чистый код и внимание к деталям — мой приоритет.</p>
+                
+                <div class="quick-nav">
+                    <a href="#projects" class="btn btn-primary">Мои проекты</a>
+                    <a href="#services" class="btn btn-outline">Услуги</a>
+                    <a href="contact.html" class="btn btn-outline">Связаться</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="container">
+            <h2>Чем я могу помочь</h2>
+            <div class="grid-3">
+                <article class="card">
+                    <h3>📱 Адаптивная верстка</h3>
+                    <p>Сайт будет идеально отображаться на смартфонах, планшетах и десктопах. Использую Flexbox и Grid.</p>
+                </article>
+                <article class="card">
+                    <h3>⚡ Frontend разработка</h3>
+                    <p>Оживляю интерфейсы с помощью JavaScript. Анимации, модальные окна, работа с API.</p>
+                </article>
+                <article class="card">
+                    <h3>🚀 SEO Оптимизация</h3>
+                    <p>Правильная семантика и структура для того, чтобы ваш сайт любили Google и Яндекс.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects" class="container">
+            <h2>Избранные проекты</h2>
+            <div class="grid-3">
+                <article class="card project-card">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80" alt="StyleFlow" class="project-img" loading="lazy">
+                    <div class="project-content">
+                        <h3>Магазин "StyleFlow"</h3>
+                        <p>Онлайн-каталог одежды с фильтрацией товаров и корзиной.</p>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=80" alt="TravelNow" class="project-img" loading="lazy">
+                    <div class="project-content">
+                        <h3>Лендинг "TravelNow"</h3>
+                        <p>Продающая страница для турфирмы с высокой конверсией.</p>
+                    </div>
+                </article>
+
+                <article class="card project-card">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80" alt="BizConsult" class="project-img" loading="lazy">
+                    <div class="project-content">
+                        <h3>Портал "BizConsult"</h3>
+                        <p>Корпоративный сайт с формами обратной связи и картами.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="faq" class="container">
+            <h2>Вопросы и ответы</h2>
+            <div class="faq-container">
+                <details>
+                    <summary>Какими технологиями вы пользуетесь?</summary>
+                    <p>Мой основной стек: HTML5, CSS3 (SCSS), JavaScript (ES6+), Git. Также работаю с Figma.</p>
+                </details>
+                <details>
+                    <summary>Есть ли поддержка после сдачи?</summary>
+                    <p>Да, я предоставляю месяц бесплатной технической поддержки для исправления возможных багов.</p>
+                </details>
+                <details>
+                    <summary>Делаете ли сайты под ключ?</summary>
+                    <p>Да, помогаю с регистрацией домена, хостинга и полной настройкой сайта.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Владимир. Веб-разработчик.</p>
+            <div class="social-icons">
+                <a href="#"><img src="img/instagram.png" alt="Inst" width="24"></a>
+                <a href="#"><img src="img/telegram.png" alt="TG" width="24"></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
